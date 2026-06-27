@@ -1,0 +1,6 @@
+<InputtableSetting name="initial_coins" args="string : {Initial Coins}; string : {1000}; uint16_t : {0}; uint16_t : {3}" />
+<InputtableSetting name="initial_hit_rate" args="string : {Initial Hit Rate}; string : {1.0}; uint16_t : {0}; uint16_t : {3}" />
+<InputtableSetting name="default_hit_rate" args="string : {Default Hit Rate}; string : {0.5}; uint16_t : {0}; uint16_t : {3}" />
+<InputtableSetting name="hit_rate_step" args="string : {Hit Rate Step}; string : {0.01}; uint16_t : {0}; uint16_t : {3}" />
+<SelectableSetting name="difficulty_level" args="string : {Difficulty Level}; uint16_t : {0}; uint16_t : {3}" />
+<ButtonComponent name="start_game" args="string : {Start Game}; uint16_t : {0}; uint16_t : {3}" />
